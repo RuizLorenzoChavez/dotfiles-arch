@@ -1,0 +1,133 @@
+"$schema" = "https://starship.rs/config-schema.json"
+
+palette = "campbell"
+add_newline = false
+
+format = """
+$os\
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_status\
+$python\
+$rlang\
+$docker_context\
+$kubernetes\
+$aws\
+$azure\
+$gcloud\
+$fill\
+$cmd_duration\
+$time
+$character"""
+
+[palettes.campbell]
+background = "#0c0c0c"     # Color 01 (Black)
+dark_gray = "#767676"      # Color 09 (Bright Black)
+light_gray = "#cccccc"     # Color 08 (White / Foreground)
+white = "#f2f2f2"          # Color 16 (Bright White)
+
+dark_red = "#c50f1f"       # Color 02 (Red)
+dark_green = "#13a10e"     # Color 03 (Green)
+dark_yellow = "#c19c00"    # Color 04 (Yellow)
+dark_blue = "#0037da"      # Color 05 (Blue)
+dark_magenta = "#881798"   # Color 06 (Magenta)
+dark_cyan = "#3a96dd"      # Color 07 (Cyan)
+
+red = "#e74856"            # Color 10 (Bright Red)
+green = "#16c60c"          # Color 11 (Bright Green)
+yellow = "#f9f1a5"         # Color 12 (Bright Yellow)
+blue = "#3b78ff"           # Color 13 (Bright Blue)
+magenta = "#b4009e"        # Color 14 (Bright Magenta)
+cyan = "#61d6d6"           # Color 15 (Bright Cyan)
+
+[fill]
+symbol = " "
+
+[os]
+disabled = false
+format = "[$symbol]($style)"
+style = "bold cyan"
+
+[os.symbols]
+Arch = "\U000f08c7 "
+Macos = "\U0000f179 "
+
+[username]
+show_always = false
+format = "[$user]($style)"
+style_user = "bold white"
+style_root = "bold red"
+
+[hostname]
+ssh_only = true
+ssh_symbol = " "
+format = "[$ssh_symbol$hostname ]($style)"
+style = "bold dark_cyan"
+
+[directory]
+format = "[$path ]($style)"
+style = "bold blue"
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+symbol = " "
+format = "[$symbol$branch ]($style)"
+style = "bold green"
+
+[git_status]
+format = "([$all_status$ahead_behind ]($style))"
+style = "bold red"
+
+[python]
+symbol = " "
+format = "[$symbol$version( \\($virtualenv\\)) ]($style)"
+style = "bold yellow"
+
+[rlang]
+symbol = "󰟔 "
+format = "[$symbol$version ]($style)"
+style = "bold dark_cyan"
+
+[docker_context]
+symbol = " "
+format = "[$symbol$context ]($style)"
+style = "bold blue"
+
+[kubernetes]
+disabled = false
+symbol = "󱃾 "
+format = "[$symbol$context( \\($namespace\\)) ]($style)"
+style = "bold magenta"
+
+[aws]
+symbol = " "
+format = "[$symbol$profile ]($style)"
+style = "bold dark_yellow"
+
+[azure]
+disabled = false
+symbol = "󰠅 "
+format = "[$symbol$subscription ]($style)"
+style = "bold cyan"
+
+[gcloud]
+symbol = " "
+format = "[$symbol$project ]($style)"
+style = "bold blue"
+
+[cmd_duration]
+min_time = 2000
+format = "[$duration ]($style)"
+style = "yellow"
+
+[time]
+disabled = false
+format = "[$time]($style)"
+style = "dark_gray"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"

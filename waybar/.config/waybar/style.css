@@ -1,0 +1,192 @@
+/* Campbell (Gogh) Color Theme */
+@define-color module-bg     rgba(12, 12, 12, 0.85);   /* #0C0C0C background */
+@define-color tooltip-bg    rgba(12, 12, 12, 0.95);
+@define-color inactive      #767676;                  /* Bright Black (Muted) */
+@define-color fg            #CCCCCC;                  /* Foreground */
+@define-color workspace-fg  @fg;
+@define-color highlight     rgba(118, 118, 118, 0.25);
+@define-color border        #3B3B3B;
+
+@define-color red           #E74856;                  /* Bright Red */
+@define-color blue          #3B78FF;                  /* Bright Blue */
+@define-color yellow        #F9F1A5;                  /* Bright Yellow */
+@define-color green         #16C60C;                  /* Bright Green */
+@define-color cyan          #61D6D6;                  /* Bright Cyan */
+@define-color magenta       #B4009E;                  /* Bright Magenta */
+
+* {
+    font-family: 'JetBrainsMono Nerd Font', monospace;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    text-shadow: none;
+}
+
+#waybar {
+    font-weight: 700;
+    background: transparent;
+    font-size: 14px;
+    color: @fg;
+    border-radius: 8px;
+}
+
+/* Pill Containers */
+#workspaces,
+#window,
+#mpris,
+#clock,
+#basic,
+#stats {
+    padding: 2px 10px;
+    border-radius: 15px;
+    background: @module-bg;
+    border: 1px solid @border;
+    margin: 0 4px;
+}
+
+#clock {
+    padding: 2px 18px;
+    font-weight: 400;
+}
+
+/* Collapse empty #window and stopped #mpris pills */
+window#waybar.empty #window,
+#mpris.stopped {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual Module Spacing */
+#network,
+#bluetooth,
+#pulseaudio,
+#backlight,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#battery {
+    padding: 1px 7px;
+}
+
+/* Workspaces */
+#workspaces button {
+    color: @workspace-fg;
+    font-size: 14px;
+    border-radius: 100%;
+    padding: 0 2px;
+    margin: 0 3px;
+    min-width: 16px;
+}
+
+#workspaces button.active {
+    color: @cyan;
+}
+
+#workspaces button.empty:not(.active) {
+    color: @inactive;
+}
+
+#workspaces button:hover {
+    background: transparent;
+}
+
+/* MPRIS States */
+#mpris {
+    color: @magenta;
+    padding: 1px 10px;
+}
+
+#mpris.paused {
+    color: @inactive;
+}
+
+/* Connected / Active States */
+#network,
+#bluetooth.connected,
+#battery.charging,
+#battery.plugged {
+    color: @green;
+}
+
+#bluetooth,
+#pulseaudio.bluetooth {
+    color: @blue;
+}
+
+/* Disabled / Muted States */
+#bluetooth.disabled,
+#bluetooth.off,
+#pulseaudio.muted {
+    color: @inactive;
+}
+
+/* Warning & Critical States */
+#cpu.warning,
+#memory.warning,
+#disk.warning,
+#temperature.warning,
+#battery.warning:not(.charging) {
+    color: @yellow;
+}
+
+#cpu.critical,
+#memory.critical,
+#disk.critical,
+#temperature.critical,
+#battery.critical:not(.charging),
+#network.disconnected,
+#network.disabled {
+    color: @red;
+}
+
+/* Tooltips & Menus */
+tooltip,
+tooltip.background {
+    background-image: none;
+    border-radius: 15px;
+    background: @tooltip-bg;
+    box-shadow: none;
+}
+
+tooltip {
+    border: 1px solid @border;
+}
+
+tooltip label {
+    padding: 3px 10px;
+    color: @fg;
+    font-weight: 700;
+}
+
+menu {
+    font-weight: 700;
+    color: @fg;
+    background: @tooltip-bg;
+    border: 1px solid @border;
+    border-radius: 14px;
+}
+
+menu > * {
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+menu > *:hover {
+    background-color: @highlight;
+    color: @fg;
+}
+
+.modules-left > widget > *,
+.modules-center > widget > *,
+.modules-right > widget > * {
+    background-color: rgba(18, 18, 18, 0.80);
+    border: none;
+    border-radius: 10px; /* match Hyprland rounding */
+    padding: 0 12px;
+    margin: 0 3px;
+}

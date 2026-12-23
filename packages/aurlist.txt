@@ -1,0 +1,3 @@
+yay-git
+yay-git-debug
+zsh-you-should-use

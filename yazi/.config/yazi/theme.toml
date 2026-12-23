@@ -1,0 +1,155 @@
+# ~/.config/yazi/theme.toml
+# Campbell (Gogh) theme for Yazi (26.9.1)
+
+[app]
+# Comment this out if you want your terminal's own background/transparency to show through
+overall = { bg = "#0C0C0C" }
+
+[mgr]
+cwd = { fg = "#61D6D6", bold = true }
+
+# Find
+find_keyword  = { fg = "#F9F1A5", bold = true, italic = true, underline = true }
+find_position = { fg = "#B4009E", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "#3A96DD", italic = true }
+
+# Markers
+marker_copied   = { fg = "#16C60C", bg = "#16C60C" }
+marker_cut      = { fg = "#E74856", bg = "#E74856" }
+marker_marked   = { fg = "#61D6D6", bg = "#61D6D6" }
+marker_selected = { fg = "#F9F1A5", bg = "#F9F1A5" }
+
+# Counts
+count_copied   = { fg = "#0C0C0C", bg = "#16C60C" }
+count_cut      = { fg = "#F2F2F2", bg = "#C50F1F" }
+count_selected = { fg = "#0C0C0C", bg = "#F9F1A5" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#767676" }
+
+[indicator]
+parent  = { fg = "#F2F2F2", bg = "#767676" }
+current = { fg = "#0C0C0C", bg = "#CCCCCC", bold = true }
+preview = { fg = "#CCCCCC", underline = true }
+padding = { open = "▐", close = "▌" }
+
+[tabs]
+active   = { fg = "#0C0C0C", bg = "#3B78FF", bold = true }
+inactive = { fg = "#CCCCCC", bg = "#767676" }
+
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#0C0C0C", bg = "#3B78FF", bold = true }
+normal_alt  = { fg = "#3B78FF", bg = "#0C0C0C" }
+
+select_main = { fg = "#0C0C0C", bg = "#16C60C", bold = true }
+select_alt  = { fg = "#16C60C", bg = "#0C0C0C" }
+
+unset_main  = { fg = "#F2F2F2", bg = "#C50F1F", bold = true }
+unset_alt   = { fg = "#E74856", bg = "#0C0C0C" }
+
+[status]
+overall = { fg = "#CCCCCC", bg = "#0C0C0C" }
+
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_type  = { fg = "#3B78FF" }
+perm_read  = { fg = "#F9F1A5" }
+perm_write = { fg = "#E74856" }
+perm_exec  = { fg = "#16C60C" }
+perm_sep   = { fg = "#767676" }
+
+# Progress
+progress_label  = { fg = "#F2F2F2", bold = true }
+progress_normal = { fg = "#13A10E", bg = "#767676" }
+progress_error  = { fg = "#E74856", bg = "#767676" }
+
+[which]
+cols            = 3
+border          = { fg = "#767676" }
+mask            = { bg = "#0C0C0C" }
+cand            = { fg = "#61D6D6", bold = true }
+rest            = { fg = "#767676" }
+desc            = { fg = "#CCCCCC" }
+separator       = "  "
+separator_style = { fg = "#767676" }
+
+[confirm]
+border  = { fg = "#3B78FF" }
+title   = { fg = "#3B78FF", bold = true }
+body    = { fg = "#CCCCCC" }
+list    = { fg = "#CCCCCC" }
+btn_yes = { fg = "#0C0C0C", bg = "#16C60C", bold = true }
+btn_no  = { fg = "#F2F2F2", bg = "#C50F1F", bold = true }
+
+[spot]
+border   = { fg = "#3B78FF" }
+title    = { fg = "#3B78FF", bold = true }
+tbl_col  = { fg = "#61D6D6", bold = true }
+tbl_cell = { fg = "#0C0C0C", bg = "#CCCCCC", bold = true }
+
+[notify]
+title_info  = { fg = "#3B78FF", bold = true }
+title_warn  = { fg = "#F9F1A5", bold = true }
+title_error = { fg = "#E74856", bold = true }
+
+[pick]
+border   = { fg = "#3B78FF" }
+active   = { fg = "#0C0C0C", bg = "#61D6D6", bold = true }
+inactive = { fg = "#CCCCCC" }
+
+[input]
+border   = { fg = "#3B78FF" }
+title    = { fg = "#3B78FF", bold = true }
+value    = { fg = "#F2F2F2" }
+selected = { reversed = true }
+
+[cmp]
+border   = { fg = "#3B78FF" }
+active   = { fg = "#0C0C0C", bg = "#61D6D6", bold = true }
+inactive = { fg = "#CCCCCC" }
+
+[tasks]
+border  = { fg = "#3B78FF" }
+title   = { fg = "#3B78FF", bold = true }
+hovered = { fg = "#0C0C0C", bg = "#CCCCCC", bold = true }
+
+[help]
+border  = { fg = "#767676" }
+chord   = { fg = "#61D6D6", bold = true }
+action  = { fg = "#CCCCCC" }
+hovered = { fg = "#0C0C0C", bg = "#3B78FF", bold = true }
+
+[filetype]
+rules = [
+  # Images
+  { mime = "image/*", fg = "#C19C00" },
+
+  # Media
+  { mime = "{audio,video}/*", fg = "#B4009E" },
+
+  # Archives
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#E74856" },
+
+  # Documents
+  { mime = "application/{pdf,doc,rtf}", fg = "#16C60C" },
+
+  # Empty files
+  { mime = "inode/empty", fg = "#3A96DD" },
+
+  # Executables & symlinks
+  { url = "*", is = "exec", fg = "#16C60C", bold = true },
+  { url = "*", is = "orphan", fg = "#F2F2F2", bg = "#C50F1F" },
+  { url = "*", is = "link", fg = "#61D6D6" },
+
+  # Fallback
+  { url = "*", fg = "#CCCCCC" },
+  { url = "*/", fg = "#3B78FF", bold = true },
+]

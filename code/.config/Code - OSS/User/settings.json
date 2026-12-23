@@ -1,0 +1,47 @@
+{
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrains Mono', monospace",
+    "editor.fontSize": 13,
+    "editor.fontLigatures": true,
+    "editor.lineNumbers": "on",
+    "editor.formatOnSave": true,
+    "editor.autoClosingBrackets": "always",
+    "editor.autoClosingQuotes": "always",
+    "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font', monospace",
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    // Minimal UI matching your Hyprland / Neovim vibe
+    "workbench.sideBar.location": "right",
+    "workbench.startupEditor": "none",
+    "editor.minimap.enabled": false,
+    "files.autoSave": "onFocusChange",
+    // Campbell (Gogh) terminal colors
+    "workbench.colorCustomizations": {
+        "terminal.background": "#0C0C0C",
+        "terminal.foreground": "#CCCCCC",
+        "terminal.ansiBlack": "#0C0C0C",
+        "terminal.ansiRed": "#C50F1F",
+        "terminal.ansiGreen": "#13A10E",
+        "terminal.ansiYellow": "#C19C00",
+        "terminal.ansiBlue": "#0037DA",
+        "terminal.ansiMagenta": "#881798",
+        "terminal.ansiCyan": "#3A96DD",
+        "terminal.ansiWhite": "#CCCCCC",
+        "terminal.ansiBrightBlack": "#767676",
+        "terminal.ansiBrightRed": "#E74856",
+        "terminal.ansiBrightGreen": "#16C60C",
+        "terminal.ansiBrightYellow": "#F9F1A5",
+        "terminal.ansiBrightBlue": "#3B78FF",
+        "terminal.ansiBrightMagenta": "#B4009E",
+        "terminal.ansiBrightCyan": "#61D6D6",
+        "terminal.ansiBrightWhite": "#F2F2F2"
+    },
+    // Python & Data Science defaults
+    "python.analysis.typeCheckingMode": "basic",
+    "ruff.organizeImports": true,
+    "notebook.lineNumbers": "on",
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "workbench.colorTheme": "Monokai Pro (Filter Spectrum)",
+    "python.languageServer": "Default",
+    "workbench.iconTheme": "Monokai Pro Icons"
+}

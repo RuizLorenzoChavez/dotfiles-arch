@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.swp
+*.bak
+# Skip Code - OSS caches if you add it later
+# Keep secrets out
+.env
+*.key
+*.pem
