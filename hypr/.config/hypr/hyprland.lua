@@ -35,7 +35,7 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal    = "wezterm"
-local fileManager = "dolphin"
+local fileManager = "wezterm start -- yazi"
 local menu        = "~/.config/rofi/launchers/type-1/launcher.sh"
 
 
