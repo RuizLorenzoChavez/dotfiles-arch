@@ -1,19 +1,17 @@
 return {
-  "lewis6991/gitsigns.nvim",
-  event = { "BufReadPre", "BufNewFile" },
-  opts = {
-    signs = {
-      add          = { text = "│" },
-      change       = { text = "│" },
-      delete       = { text = "_" },
-      topdelete    = { text = "‾" },
-      changedelete = { text = "~" },
+    "kdheepak/lazygit.nvim",
+    lazy = true,
+    cmd = {
+        "LazyGit",
+        "LazyGitConfig",
+        "LazyGitCurrentFile",
+        "LazyGitFilter",
+        "LazyGitFilterCurrentFile",
     },
-    current_line_blame = true, -- Inline git blame on the current line
-    current_line_blame_opts = {
-      virt_text = true,
-      virt_text_pos = "eol",
-      delay = 400,
+    dependencies = {
+        "nvim-lua/plenary.nvim",
     },
-  },
+    keys = {
+        { "<leader>gg", "<cmd>LazyGit<cr>", desc = "Open LazyGit" },
+    },
 }
